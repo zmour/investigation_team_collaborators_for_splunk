@@ -1,0 +1,9 @@
+<nav search_view="search" color="#2563EB">
+  <view name="overview" default="true" />
+  <view name="teams" />
+  <view name="add_team" />
+  <view name="rules" />
+  <view name="capabilities" />
+  <view name="guide" />
+  <view name="search" />
+</nav>
